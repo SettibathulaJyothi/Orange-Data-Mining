@@ -5,3 +5,4 @@
 + It can be used through a nice and intuitive user interface or, for more advanced users, as a module for the Python programming language.  
 + Orange 3 is the latest version of Orange (for Python 3).
 + https://orangedatamining.com/ 
+ 
